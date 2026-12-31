@@ -1,0 +1,47 @@
+Focused Vitest results for the scheduled-workspace change
+
+packages/protocol
+$ npx --no-install vitest run src/schedule/rpc-schemas.test.ts src/paseo-tool-presentation/detail-sections.test.ts --bail=1
+Test Files  2 passed (2)
+Tests  16 passed (16)
+
+packages/client
+$ npx --no-install vitest run src/daemon-client.test.ts --bail=1
+Test Files  1 passed (1)
+Tests  787 passed (787)
+
+$ npx --no-install vitest run --maxWorkers=1 src/index.test.ts --bail=1 -t schedules
+Test Files  1 passed (1)
+Tests  42 passed | 289 skipped (331)
+
+packages/server
+$ npx --no-install vitest run --maxWorkers=1 src/server/schedule/service.test.ts src/server/schedule/live-heartbeats.test.ts src/server/session/schedule/schedule-session.test.ts src/server/agent/providers/opencode/bridge-input-errors.test.ts src/server/plugins/plugin-session-scope.e2e.test.ts --bail=1
+Test Files  5 passed (5)
+Tests  114 passed | 2 skipped (116)
+
+$ npx --no-install vitest run src/server/agent/mcp-parity.e2e.test.ts --maxWorkers=1 --bail=1 -t 'Suite C: Schedule Tools'
+Test Files  1 passed (1)
+Tests  11 passed | 36 skipped (47)
+
+packages/cli
+$ npx --no-install vitest run --maxWorkers=1 src/commands/schedule/shared.test.ts src/commands/schedule/schema.test.ts --bail=1
+Test Files  2 passed (2)
+Tests  53 passed (53)
+
+$ npx --no-install vitest run src/cli-surface.test.ts --bail=1 --hookTimeout 120000 -t schedule
+Test Files  1 passed (1)
+Tests  1 passed | 47 skipped (48)
+
+packages/app
+$ npx --no-install vitest run --project unit --maxWorkers=1 src/schedules/schedule-form-model.test.ts src/schedules/schedule-project-targets.test.ts src/schedules/use-schedule-form-model.test.tsx src/i18n/resources.test.ts --bail=1
+Test Files  4 passed (4)
+Tests  84 passed (84)
+
+Two filesystem-permission cases skip when run as root. The other skipped cases are outside the named test filters.
+
+The schedule service suite was also run as a regular Linux user to cover both filesystem-permission cases.
+$ npx --no-install vitest run --maxWorkers=1 src/server/schedule/service.test.ts --bail=1
+Test Files  1 passed (1)
+Tests  103 passed (103)
+
+Distinct focused Vitest cases passed  1110

@@ -1,0 +1,3 @@
+$ git show upstream/main:packages/protocol/src/schedule/types.ts
+Borrowed run parsed with upstream main's schema {"id":"b3407809-5957-4fb0-a386-ec04a6d57601","scheduledFor":"2026-12-31T13:19:54.373Z","startedAt":"2026-12-31T13:19:55.350Z","endedAt":null,"status":"running","agentId":"e0229917-e5a0-4929-92be-0050d22b8d84","output":null,"error":null}
+PASS

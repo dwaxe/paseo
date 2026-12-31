@@ -1,0 +1,14 @@
+
+> @getpaseo/app@0.23.2 test:e2e
+> playwright test --project=browser schedules-project-target.spec.ts -g creates, reopens, rebinds and clears --retries=0 --output <qa-directory>/browser-final
+
+[e2e] Static web export ready on port 46337 (<qa-directory>/web-dist)
+
+Running 1 test using 1 worker
+
+[e2e] Worker 0 daemon started on port 39187, home: /tmp/paseo-e2e-worker-0-kQlvDA
+  ✓  1 [browser] › e2e/browser/schedules-project-target.spec.ts:218:7 › Schedules project target › creates, reopens, rebinds and clears a schedule's workspace (11.3s)
+[e2e] Worker 0 daemon stopped
+[e2e] Static web server stopped
+
+  1 passed (17.5s)

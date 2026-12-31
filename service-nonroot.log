@@ -1,0 +1,10 @@
+
+ RUN  v4.1.12 packages/server
+
+ ✓ src/server/schedule/service.test.ts (103 tests) 1341ms
+
+ Test Files  1 passed (1)
+      Tests  103 passed (103)
+   Start at  13:55:44
+   Duration  6.86s (transform 3.90s, setup 173ms, import 5.10s, tests 1.34s, environment 0ms)
+

@@ -1,0 +1,8 @@
+
+> paseo@0.23.2 format:check
+> oxfmt --check .
+
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 92290ms on 9085 files using 4 threads.

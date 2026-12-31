@@ -1,0 +1,15 @@
+5ba8382122e9fcee15eae53fed6ca052997d09a6
+
+> paseo@0.23.2 lint
+> oxlint packages/app/e2e/browser/schedules-project-target.spec.ts packages/app/src/components/schedules/schedule-form-sheet.tsx packages/app/src/i18n/resources/ar.ts packages/app/src/i18n/resources/en.ts packages/app/src/i18n/resources/es.ts packages/app/src/i18n/resources/fr.ts packages/app/src/i18n/resources/ja.ts packages/app/src/i18n/resources/ko.ts packages/app/src/i18n/resources/pt-BR.ts packages/app/src/i18n/resources/ru.ts packages/app/src/i18n/resources/zh-CN.ts packages/app/src/schedules/schedule-form-model.test.ts packages/app/src/schedules/schedule-form-model.ts packages/app/src/schedules/schedule-project-targets.ts packages/app/src/schedules/use-schedule-form-model.test.tsx packages/cli/src/commands/schedule/create.ts packages/cli/src/commands/schedule/index.ts packages/cli/src/commands/schedule/schema.test.ts packages/cli/src/commands/schedule/schema.ts packages/cli/src/commands/schedule/shared.test.ts packages/cli/src/commands/schedule/shared.ts packages/cli/src/commands/schedule/types.ts packages/cli/src/commands/schedule/update.ts packages/client/src/daemon-client-core.ts packages/client/src/daemon-client.test.ts packages/client/src/schedules/index.ts packages/protocol/src/messages.ts packages/protocol/src/paseo-tool-presentation/catalog.ts packages/protocol/src/schedule/rpc-schemas.test.ts packages/protocol/src/schedule/rpc-schemas.ts packages/protocol/src/schedule/types.ts packages/server/src/server/agent/mcp-parity.e2e.test.ts packages/server/src/server/agent/providers/opencode/bridge-input-errors.test.ts packages/server/src/server/agent/tools/paseo-tools.ts packages/server/src/server/bootstrap.ts packages/server/src/server/plugins/plugin-session-scope.e2e.test.ts packages/server/src/server/schedule/live-heartbeats.test.ts packages/server/src/server/schedule/service.test.ts packages/server/src/server/schedule/service.ts packages/server/src/server/session/session-scope-guard.ts packages/server/src/server/websocket-server.ts
+
+Found 0 warnings and 0 errors.
+Finished in 7.7s on 41 files with 177 rules using 4 threads.
+
+> paseo@0.23.2 format:check
+> oxfmt --check .
+
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 54750ms on 9085 files using 4 threads.
